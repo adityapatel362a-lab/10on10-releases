@@ -6,47 +6,32 @@
 
 Calm, ad-free daily news in **simple English & Hindi** — 10 stories across 10 industries, in 10 minutes.
 
-> **This repository distributes public signed APK releases only.** Source code is maintained privately.
+> **This repository distributes public signed APK releases and audio briefings only.** Source code is maintained privately.
 
 ---
 
-## Download (`v3.9` · Build `34`)
+## Download (`v4.2` · Build `37`)
 
-- **Direct APK (GitHub Release):** [Download `10on10-v3.9.apk`](https://github.com/adityapatel362a-lab/10on10-releases/releases/latest/download/10on10-v3.9.apk) (`12 MB` · Android 8.0+)
+- **Direct APK (GitHub Release):** [Download `10on10-v4.2.apk`](https://github.com/adityapatel362a-lab/10on10-releases/releases/latest/download/10on10-v4.2.apk) (`12 MB` · Android 8.0+)
 - **Download Website:** https://ten-on-ten-app.pages.dev
 - **All Releases:** https://github.com/adityapatel362a-lab/10on10-releases/releases
 
-### Obtainium Auto-Updates
-Add this repo URL inside [Obtainium](https://obtainium.imranr.dev/) to receive automatic update alerts:
-```text
-https://github.com/adityapatel362a-lab/10on10-releases
-```
-
 ---
 
-## Why 10 on 10?
+## What's New in `v4.2`
 
-- **Smart Daily Mix:** 10 verified stories across India, World, Biz & Economy, Tech, Education, Climate, Science, Health, Culture, and Sports — never repetitive.
-- **Explore Industry Decks:** Focused 10-card deck for every industry in clean single-line layout.
-- **EN | हिं Toggle:** Switch between clear English and everyday Hindi anytime with one tap.
-- **Instant Word Meaning:** Long-press any unfamiliar word for a concise 6–8 word explanation.
-- **Offline Audio Briefing:** Hands-free listening with an interactive 24-bar waveform seekbar using on-device voice.
-- **Zero Ads · Zero Dangerous Permissions · 12 MB:** App manifest declares only `INTERNET` (no Camera, Mic, Location, SMS, or Contacts). *(Standard AndroidX/Firebase libraries add `ACCESS_NETWORK_STATE`, `USE_BIOMETRIC`, `USE_FINGERPRINT`, and `READ_GSERVICES` in the merged manifest.)*
+- **Fresh Shuffle Every Open:** Unread stories rise to the top with a new mix seed on every app open (max 2 per category, zero back-to-back repeats).
+- **Automatic In-App Update Alert:** Quiet 1-tap Update banner whenever a newer version is released.
+- **Studio Male Neural Audio:** Built-in `MediaPlayer` plays crisp `MadhurNeural` (HI) & `PrabhatNeural` (EN) MP3 briefings with automatic local disk caching and offline TTS fallback.
+- **Clean 4-Tab Frosted Dock:** `Today`, `Explore`, `Audio`, and `Saved` with 1-line English industry decks and 24-bar waveform player.
 
 ---
 
 ## Verify Download Integrity (SHA-256)
 
-**Expected SHA-256 (`10on10-v3.9.apk`):**
+**Expected SHA-256 (`10on10-v4.2.apk`):**
 ```text
-782cf2afa4f6be17d9dda46ce84048596586d79a792642db895b7b5f73e4c3f0
-```
-
-Verify on macOS / Linux:
-```bash
-shasum -a 256 10on10-v3.9.apk
-# or
-sha256sum 10on10-v3.9.apk
+f67bd63e624ac404467e5e58c6d0cedf275457ad6f6d9c985c56cea89ed9032b
 ```
 
 Package Name: `in.tenonten.app` · Release Signer SHA-256: `674ece7fe1e618383a69319988b0b8a17ab6799228515e9982181306b24a92d7`
@@ -58,3 +43,4 @@ Package Name: `in.tenonten.app` · Release Signer SHA-256: `674ece7fe1e618383a69
 - **Privacy Policy:** https://ten-on-ten-api.adityapatel362a.workers.dev/privacy
 - **Terms of Service:** https://ten-on-ten-api.adityapatel362a.workers.dev/terms
 - **Live System Status:** https://ten-on-ten-api.adityapatel362a.workers.dev/status
+- **Contact:** adityapatel362a@gmail.com
